@@ -1,0 +1,104 @@
+.review-access-page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 2rem;
+  background:
+    radial-gradient(circle at 18% 18%, rgba(255, 137, 196, 0.28), transparent 30rem),
+    linear-gradient(135deg, var(--cream) 0%, #fff7e8 52%, #ffd9c9 100%);
+}
+
+.review-access-card {
+  width: min(100%, 28rem);
+  padding: 2rem;
+  border: 1px solid rgba(92, 67, 50, 0.14);
+  border-radius: var(--radius-lg);
+  background: rgba(255, 255, 255, 0.74);
+  box-shadow: var(--shadow-soft);
+  text-align: center;
+}
+
+.review-access-logo {
+  width: 88px;
+  height: 88px;
+  object-fit: contain;
+  margin: 0 auto 1rem;
+}
+
+.review-access-eyebrow {
+  margin-bottom: 0.45rem;
+  color: var(--orange);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.review-access-card h1 {
+  margin-bottom: 0.7rem;
+  color: var(--brown);
+  font-size: clamp(2rem, 7vw, 3rem);
+  line-height: 1;
+}
+
+.review-access-copy {
+  max-width: 22rem;
+  margin: 0 auto 1.5rem;
+  color: var(--soft-black);
+  line-height: 1.6;
+}
+
+.review-access-form {
+  display: grid;
+  gap: 0.75rem;
+  text-align: left;
+}
+
+.review-access-form label {
+  color: var(--brown);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.review-access-form input[type='password'] {
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.75rem 0.9rem;
+  border: 2px solid rgba(92, 67, 50, 0.22);
+  border-radius: 12px;
+  background: var(--white);
+  color: var(--soft-black);
+  font: inherit;
+}
+
+.review-access-form input[type='password']:focus {
+  outline: none;
+  border-color: var(--orange);
+  box-shadow: 0 0 0 4px rgba(247, 52, 0, 0.12);
+}
+
+.review-access-form button {
+  width: 100%;
+  min-height: 3rem;
+  margin-top: 0.25rem;
+  background: var(--orange);
+  color: var(--cream);
+  font: inherit;
+  font-weight: 700;
+}
+
+.review-access-error {
+  color: var(--orange);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+@media (max-width: 520px) {
+  .review-access-page {
+    padding: 1rem;
+  }
+
+  .review-access-card {
+    padding: 1.5rem;
+  }
+}

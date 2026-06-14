@@ -1,5 +1,5 @@
 import './Footer.css'
-import { FaTiktok, FaInstagram, FaCalendarAlt } from 'react-icons/fa'
+import { FaTiktok, FaInstagram, FaCalendarAlt, FaEnvelope } from 'react-icons/fa'
 
 export default function Footer() {
   return (
@@ -51,6 +51,13 @@ export default function Footer() {
             rel="noreferrer"
           >
             <FaCalendarAlt  />
+          </a>
+
+          <a
+            href="mailto:hello@chicasycafecito.com"
+            title="Email Chicas y Cafecito"
+          >
+            <FaEnvelope />
           </a>
         </div>
 
