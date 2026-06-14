@@ -1,0 +1,101 @@
+.bookclub-section {
+  padding: 6rem 4rem;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+
+  align-items: center;
+}
+
+.bookclub-image img {
+  width: 100%;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+}
+
+.bookclub-label {
+  text-transform: uppercase;
+  letter-spacing: 2px;
+
+  margin-bottom: 1rem;
+}
+
+.bookclub-content h2 {
+  font-size: 3rem;
+  color: var(--soft-black);
+
+  margin-bottom: 1.5rem;
+}
+
+.bookclub-description {
+  font-size: 18px;
+  line-height: 1.8;
+
+  max-width: 500px;
+
+  margin-bottom: 2rem;
+}
+
+.bookclub-content button,
+.bookclub-content .bookclub-join-btn {
+  border: none;
+  font-size: 18px;
+  font-weight: 700;
+
+  background: var(--orange);
+  color: var(--cream);
+
+  padding: 1.15rem 2.3rem;
+
+  border-radius: 999px;
+
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.bookclub-join-btn {
+  touch-action: manipulation;
+}
+
+.bookclub-join-wrap {
+  position: relative;
+  display: inline-flex;
+}
+
+.bookclub-join-toggle {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .bookclub-section {
+    grid-template-columns: 1fr;
+    padding: 4rem 2rem;
+  }
+
+  .bookclub-content {
+    text-align: center;
+  }
+
+  .bookclub-content h2 {
+    font-size: 2.3rem;
+  }
+
+  .bookclub-join-wrap {
+    margin: 0 auto;
+  }
+
+  .bookclub-join-toggle {
+    display: block;
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    pointer-events: auto;
+    -webkit-appearance: none;
+    appearance: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+  }
+}

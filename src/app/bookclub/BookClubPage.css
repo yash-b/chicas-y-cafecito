@@ -1,0 +1,368 @@
+.bookclub-page-hero {
+  min-height: 75vh;
+  padding: 6rem 4rem;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 4rem;
+}
+
+.bookclub-page-label,
+.books-read-header p,
+.bookclub-events-header p {
+  text-transform: uppercase;
+  letter-spacing: 2px;
+
+  margin-bottom: 1rem;
+}
+
+.bookclub-page-content h1 {
+  font-size: 4rem;
+  line-height: 1.1;
+
+  color: var(--soft-black);
+
+  margin-bottom: 1.5rem;
+}
+
+.bookclub-page-description {
+  font-size: 18px;
+  line-height: 1.8;
+  max-width: 520px;
+}
+
+.bookclub-page-image {
+  position: relative;
+  width: 100%;
+  min-height: 520px;
+
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+}
+
+.bookclub-page-image img,
+.bookclub-event-image img {
+  object-fit: cover;
+}
+
+.books-read-section,
+.bookclub-events-section {
+  padding: 6rem 4rem;
+}
+
+.books-read-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 2rem;
+
+  margin-bottom: 3rem;
+}
+
+.books-read-header h2,
+.bookclub-events-header h2 {
+  font-size: 3rem;
+  color: var(--soft-black);
+}
+
+.books-read-count {
+  min-width: 150px;
+  padding: 1.2rem 1.5rem;
+
+  background: var(--brown);
+  color: var(--cream);
+
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+
+  text-align: center;
+}
+
+.books-read-count strong {
+  display: block;
+  font-size: 2.5rem;
+  line-height: 1;
+}
+
+.books-read-count span {
+  display: block;
+  margin-top: 0.4rem;
+}
+
+.book-shelf-wrap {
+  display: grid;
+  grid-template-columns: 44px 1fr 44px;
+  grid-template-rows: auto 26px;
+  align-items: center;
+  gap: 1rem;
+}
+
+.book-shelf {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 190px;
+  gap: 1.25rem;
+  position: relative;
+  z-index: 1;
+
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.book-shelf::-webkit-scrollbar {
+  display: none;
+}
+
+.book-shelf-arrow {
+  width: 44px;
+  height: 44px;
+  padding: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: var(--orange);
+  color: var(--cream);
+
+  border: none;
+  border-radius: 50%;
+
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.book-shelf-plank {
+  grid-column: 1 / -1;
+  grid-row: 2;
+
+  height: 24px;
+  border-radius: 5px;
+
+  background:
+    repeating-linear-gradient(
+      100deg,
+      rgba(255,255,255,0.06) 0px,
+      rgba(255,255,255,0.06) 3px,
+      rgba(0,0,0,0.03) 3px,
+      rgba(0,0,0,0.03) 8px
+    ),
+    linear-gradient(
+      180deg,
+      #7a5a46 0%,
+      #664835 52%,
+      #523725 100%
+    );
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,0.18),
+    inset 0 -2px 0 rgba(0,0,0,0.18),
+    0 6px 14px rgba(0,0,0,0.2);
+}
+
+.book-cover {
+  position: relative;
+  min-height: 280px;
+  padding: 1.4rem 1.2rem 1.4rem 2rem;
+
+  display: flex;
+  align-items: flex-end;
+
+  border-radius: 10px 6px 6px 10px;
+  box-shadow: 0 14px 28px rgba(0,0,0,0.18);
+
+  scroll-snap-align: start;
+  overflow: hidden;
+}
+
+.book-cover::after {
+  content: '';
+  position: absolute;
+  inset: 1rem;
+
+  border: 1px solid rgba(255,255,255,0.45);
+  border-radius: 6px;
+}
+
+.book-cover-spine {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 18px;
+
+  background: rgba(0,0,0,0.16);
+}
+
+.book-cover-content {
+  position: relative;
+  z-index: 1;
+}
+
+.book-cover-content p {
+  margin-bottom: 0.8rem;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.book-cover-content h3 {
+  font-size: 1.35rem;
+  line-height: 1.15;
+  color: inherit;
+}
+
+.book-cover-coral {
+  background: var(--orange);
+  color: var(--cream);
+}
+
+.book-cover-rose {
+  background: var(--pink);
+  color: var(--soft-black);
+}
+
+.book-cover-tan {
+  background: var(--tan);
+  color: var(--soft-black);
+}
+
+.book-cover-brown {
+  background: var(--brown);
+  color: var(--cream);
+}
+
+.book-cover-pink {
+  background: linear-gradient(135deg, var(--pink), var(--tan));
+  color: var(--soft-black);
+}
+
+.bookclub-events-header {
+  margin-bottom: 3rem;
+}
+
+.bookclub-events-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.bookclub-event-card {
+  background: var(--pink);
+
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+
+  transition: 0.3s ease;
+}
+
+.bookclub-event-card:hover {
+  transform: translateY(-6px);
+}
+
+.bookclub-event-image {
+  position: relative;
+  width: 100%;
+  height: 280px;
+}
+
+.bookclub-event-content {
+  padding: 1.5rem;
+}
+
+.bookclub-event-content p {
+  margin-bottom: 0.5rem;
+}
+
+.bookclub-event-content h3 {
+  color: var(--soft-black);
+  margin-bottom: 1rem;
+}
+
+.bookclub-event-content button {
+  border: none;
+
+  background: var(--orange);
+  color: var(--white);
+
+  padding: 0.8rem 1.4rem;
+  border-radius: 999px;
+
+  cursor: pointer;
+}
+
+@media (max-width: 992px) {
+  .bookclub-events-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .bookclub-page-hero {
+    grid-template-columns: 1fr;
+    min-height: unset;
+    padding: 4rem 2rem;
+    gap: 2rem;
+  }
+
+  .bookclub-page-content {
+    text-align: center;
+  }
+
+  .bookclub-page-content h1 {
+    font-size: 2.5rem;
+  }
+
+  .bookclub-page-description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .bookclub-page-image {
+    min-height: 340px;
+    order: -1;
+  }
+
+  .books-read-section,
+  .bookclub-events-section {
+    padding: 4rem 2rem;
+  }
+
+  .books-read-header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .books-read-header h2,
+  .bookclub-events-header h2 {
+    font-size: 2.2rem;
+  }
+
+  .books-read-count {
+    width: 100%;
+  }
+
+  .book-shelf-wrap {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 24px;
+  }
+
+  .book-shelf-arrow {
+    display: none;
+  }
+
+  .book-shelf {
+    grid-auto-columns: 170px;
+  }
+
+  .book-cover {
+    min-height: 250px;
+  }
+
+  .bookclub-events-grid {
+    grid-template-columns: 1fr;
+  }
+}

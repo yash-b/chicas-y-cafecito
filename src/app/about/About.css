@@ -1,0 +1,266 @@
+.about-page {
+  padding: 5rem 4rem 6rem;
+}
+
+.about-hero {
+  min-height: 74vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 4rem;
+  margin-bottom: 5rem;
+}
+
+.about-eyebrow,
+.about-section-header p,
+.about-kicker {
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 1rem;
+}
+
+.about-hero-copy h1 {
+  font-size: 4rem;
+  line-height: 1.08;
+  color: var(--soft-black);
+  margin-bottom: 1.5rem;
+  max-width: 12ch;
+}
+
+.about-hero-description,
+.about-story-card p,
+.about-founder-copy p,
+.about-team-bio {
+  font-size: 18px;
+  line-height: 1.85;
+}
+
+.about-team-intro {
+  max-width: 44rem;
+  font-size: 18px;
+  line-height: 1.85;
+}
+
+.about-hero-image,
+.about-founder-image {
+  position: relative;
+  width: 100%;
+  min-height: 520px;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+}
+
+.about-hero-image img,
+.about-founder-image img {
+  object-fit: cover;
+}
+
+.about-section {
+  margin-top: 5rem;
+}
+
+.about-section-header {
+  margin-bottom: 2.5rem;
+}
+
+.about-section-header h2,
+.about-founder-copy h3 {
+  font-size: 3rem;
+  color: var(--soft-black);
+}
+
+.about-mission {
+  margin-bottom: 2rem;
+  max-width: 760px;
+}
+
+.about-mission-statement {
+  font-size: 1.8rem;
+  line-height: 1.45;
+  font-weight: 600;
+  color: var(--soft-black);
+}
+
+.about-values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.about-value-card,
+.about-story-card,
+.about-team-card {
+  background: rgba(247, 242, 221, 0.88);
+  border: 1px solid rgba(92, 67, 50, 0.08);
+  border-radius: 8px;
+  box-shadow: var(--shadow-soft);
+}
+
+.about-value-card {
+  padding: 1.5rem;
+}
+
+.about-value-card h3 {
+  font-size: 1.35rem;
+  color: var(--soft-black);
+  margin-bottom: 0.75rem;
+}
+
+.about-value-card p {
+  line-height: 1.75;
+}
+
+.about-story-card {
+  padding: 2rem;
+  max-width: 920px;
+}
+
+.about-story-card p + p {
+  margin-top: 1rem;
+}
+
+.about-founder-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.about-founder-copy p + p {
+  margin-top: 1rem;
+}
+
+.about-team-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.about-team-card {
+  padding: 1.5rem;
+  display: grid;
+  gap: 1.2rem;
+}
+
+.about-team-headshot {
+  width: 100%;
+  aspect-ratio: 5 / 4;
+}
+
+.about-team-headshot-inner {
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+  border: 2px dashed rgba(92, 67, 50, 0.22);
+  background: linear-gradient(
+    135deg,
+    rgba(255, 137, 196, 0.18),
+    rgba(247, 52, 0, 0.14),
+    rgba(215, 184, 156, 0.3)
+  );
+  display: grid;
+  place-items: center;
+  text-align: center;
+  color: rgba(31, 26, 23, 0.72);
+  font-weight: 600;
+  padding: 1rem;
+}
+
+.about-team-meta {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.about-team-meta h3 {
+  font-size: 1.45rem;
+  color: var(--soft-black);
+  margin-bottom: 0.35rem;
+}
+
+.about-team-role {
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.about-team-city {
+  color: rgba(31, 26, 23, 0.7);
+}
+
+.about-team-link {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.58);
+  color: var(--soft-black);
+  text-decoration: none;
+  flex: 0 0 auto;
+  transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
+}
+
+.about-team-link:hover {
+  transform: translateY(-2px);
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--orange);
+}
+
+.about-team-funfact {
+  color: rgba(31, 26, 23, 0.76);
+  line-height: 1.65;
+}
+
+@media (max-width: 1100px) {
+  .about-values-grid,
+  .about-team-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 900px) {
+  .about-hero,
+  .about-founder-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-hero-image,
+  .about-founder-image {
+    min-height: 360px;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-page {
+    padding: 4rem 2rem;
+  }
+
+  .about-hero {
+    min-height: unset;
+    gap: 2rem;
+    margin-bottom: 4rem;
+  }
+
+  .about-hero-copy,
+  .about-founder-copy {
+    text-align: center;
+  }
+
+  .about-hero-copy h1,
+  .about-section-header h2,
+  .about-founder-copy h3 {
+    font-size: 2.5rem;
+  }
+
+  .about-values-grid,
+  .about-team-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-mission-statement {
+    font-size: 1.45rem;
+  }
+}

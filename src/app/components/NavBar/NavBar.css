@@ -1,0 +1,266 @@
+.navbar {
+  width: 100%;
+  height: 80px;
+
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+
+  padding: 0 4rem;
+
+  background: var(--orange);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.16);
+
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  gap: 3rem; 
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-self: start;
+  pointer-events: none;
+  position: relative;
+  z-index: 3200;
+}
+
+.logo-link {
+  display: flex;
+  align-items: center;
+  pointer-events: auto;
+}
+
+.logo-img {
+  height: 100px;
+  width: auto;
+  object-fit: contain;
+  pointer-events: auto;
+
+  filter: drop-shadow(0 12px 10px rgba(0,0,0,0.25));
+  /* transform: translateY(5px); */
+  transition: transform 0.2s ease;
+}
+
+.logo-img:hover {
+  transform: scale(1.03);
+}
+
+
+.nav-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  justify-self: center;
+  transform: translateY(-8px);
+}
+
+.nav-spacer {
+  flex: 1;
+}
+
+.nav-links a,
+.nav-links .nav-join-btn {
+  color: var(--cream); 
+  text-decoration-line: underline;
+  text-decoration-style: dashed;
+  text-decoration-color: transparent;
+  text-underline-offset: 0.35rem;
+  transition: 0.2s ease;
+  font-weight: 750;
+  font-size:larger;
+  line-height: 1;
+  white-space: nowrap;
+  z-index: 1500;
+  padding: 0.7rem 1.1rem;
+  border-radius: 10px;
+}
+
+.nav-links .nav-join-btn {
+  display: inline-flex;
+  align-items: center;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  border-radius: 0;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.mobile-join-toggle {
+  display: none;
+}
+
+.nav-links.active {
+  pointer-events: auto;
+}
+
+.nav-links a:hover,
+.nav-links .nav-join-btn:hover {
+  color: var(--pink);
+  text-decoration-color: var(--pink);
+  cursor: grab;
+}
+
+.nav-links a.nav-link-active {
+  color: var(--cream);
+  text-decoration-color: transparent;
+  background: rgba(255, 255, 255, 0.16);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+}
+
+.mobile-menu-toggle {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+  -webkit-appearance: none;
+  appearance: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-sizing: border-box;
+}
+
+.mobile-menu-btn {
+  display: none;
+  position: relative;
+  z-index: 3000;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  font-size: 2rem;
+  color: var(--cream);
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.menu-icon {
+  position: absolute;
+}
+
+.menu-icon-close {
+  display: none;
+}
+
+.mobile-menu-toggle:checked + .mobile-menu-btn .menu-icon-open {
+  display: none;
+}
+
+.mobile-menu-toggle:checked + .mobile-menu-btn .menu-icon-close {
+  display: block;
+}
+
+.mobile-menu-btn:hover {
+  transform: none;
+  filter: none;
+  box-shadow: none;
+}
+
+@media (max-width: 1100px) {
+  .logo {
+    flex: unset;
+  }
+
+  .navbar {
+    display: flex;
+    padding: 1rem;
+    justify-content: space-between;
+  }
+
+  .mobile-menu-btn {
+    display: flex;
+    position: absolute;
+    right: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 3000;
+  }
+
+  .mobile-menu-toggle {
+    display: block;
+    position: absolute;
+    right: 1rem;
+    top: 50%;
+    width: 44px;
+    height: 44px;
+    margin: 0;
+    opacity: 0;
+    pointer-events: auto;
+    transform: translateY(-50%);
+    z-index: 4000;
+    -webkit-appearance: none;
+    appearance: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    box-sizing: border-box;
+  }
+
+  .mobile-menu-btn:hover {
+    transform: translateY(-50%);
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 80px;
+    left: 0;
+    width: 100%;
+    display: flex;
+    background: var(--orange);
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 2rem 0;
+    box-shadow: var(--shadow-soft);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: 0.3s ease;
+    pointer-events: none;
+    z-index: 900;
+    transform: translateY(-10px);
+  }
+
+  .mobile-join-toggle {
+    display: block;
+    position: absolute;
+    bottom: 2rem;
+    left: 50%;
+    width: 120px;
+    height: 32px;
+    transform: translateX(-50%);
+    opacity: 0;
+    pointer-events: auto;
+    z-index: 1100;
+    -webkit-appearance: none;
+    appearance: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+  }
+
+  .mobile-menu-toggle:checked ~ .nav-links,
+  .nav-links.active {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
+
+  .nav-spacer {
+    display: none;
+  }
+} 

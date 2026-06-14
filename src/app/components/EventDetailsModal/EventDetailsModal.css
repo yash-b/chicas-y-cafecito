@@ -1,0 +1,129 @@
+.event-details-modal {
+  width: min(94vw, 980px);
+}
+
+.event-details-grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.event-details-image {
+  position: relative;
+  width: 100%;
+  min-height: 420px;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: var(--shadow-soft);
+}
+
+.event-details-image img {
+  object-fit: cover;
+}
+
+.event-details-copy {
+  display: grid;
+  gap: 1rem;
+}
+
+.event-details-copy .popup-label,
+.event-details-copy h2,
+.event-details-copy p {
+  margin-bottom: 0;
+}
+
+.event-details-badges {
+  margin-bottom: 0;
+}
+
+.event-details-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem 1.25rem;
+  margin: 0;
+}
+
+.event-details-list div {
+  padding: 1rem;
+  border-radius: 8px;
+  background: rgba(247, 242, 221, 0.72);
+  border: 1px solid rgba(92, 67, 50, 0.08);
+}
+
+.event-details-list dt {
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  color: rgba(31, 26, 23, 0.62);
+  margin-bottom: 0.35rem;
+}
+
+.event-details-list dd {
+  margin: 0;
+  color: var(--soft-black);
+  line-height: 1.5;
+}
+
+.event-details-description {
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.event-details-footer {
+  grid-column: 1 / -1;
+  display: grid;
+  gap: 0.5rem;
+  margin-top: -0.5rem;
+}
+
+.event-details-note {
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: rgba(31, 26, 23, 0.72);
+  margin: 0;
+}
+
+.event-details-note-link {
+  color: var(--orange);
+  text-decoration: underline;
+  text-decoration-style: dashed;
+  text-underline-offset: 0.14em;
+}
+
+.event-details-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.event-details-rsvp {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  background: var(--orange);
+  color: var(--cream);
+  padding: 1rem 2rem;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+@media (max-width: 900px) {
+  .event-details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .event-details-image {
+    min-height: 300px;
+  }
+
+  .event-details-list {
+    grid-template-columns: 1fr;
+  }
+
+  .event-details-actions {
+    justify-content: flex-start;
+  }
+}

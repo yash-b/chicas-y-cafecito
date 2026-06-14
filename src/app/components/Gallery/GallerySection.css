@@ -1,0 +1,80 @@
+.gallery-section {
+  padding: 6rem 4rem;
+}
+
+.gallery-section-header {
+  margin-bottom: 2.5rem;
+  max-width: 42rem;
+}
+
+.gallery-section-header > p:first-child {
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 1rem;
+}
+
+.gallery-section-header h2 {
+  font-size: 3rem;
+  color: var(--soft-black);
+  margin-bottom: 1rem;
+}
+
+.gallery-section-description {
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.gallery-embed-shell {
+  min-height: 26rem;
+  padding: 1.5rem;
+  border-radius: 8px;
+  background: rgba(247, 242, 221, 0.52);
+  box-shadow: var(--shadow-soft);
+  backdrop-filter: blur(10px);
+}
+
+.gallery-elfsight-widget {
+  min-height: 22rem;
+}
+
+.gallery-placeholder {
+  min-height: 22rem;
+  display: grid;
+  align-content: center;
+  gap: 1rem;
+  max-width: 34rem;
+}
+
+.gallery-placeholder h3 {
+  font-size: 1.5rem;
+  color: var(--soft-black);
+}
+
+.gallery-placeholder p {
+  line-height: 1.75;
+}
+
+.gallery-placeholder code {
+  font-family: inherit;
+  font-weight: 700;
+  color: var(--orange);
+}
+
+.gallery-placeholder-steps {
+  padding-left: 1.25rem;
+  line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+  .gallery-section {
+    padding: 4rem 2rem;
+  }
+
+  .gallery-section-header h2 {
+    font-size: 2.2rem;
+  }
+
+  .gallery-embed-shell {
+    padding: 1rem;
+  }
+}
